@@ -37,4 +37,4 @@ Systemoptimierungen und Tweaks können die Arbeitsweise von Windows verändern. 
 
 ---
 
-© 2026 MKS Software · PulsePC ist nicht mit Microsoft verbunden.
+© 2026 by Matze · PulsePC ist nicht mit Microsoft verbunden.
